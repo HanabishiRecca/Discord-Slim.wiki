@@ -7,7 +7,7 @@ Make sure you have some understaning of **[Discord API](https://discordapp.com/d
 ### `Client` - main client class.  
 Methods  
 * `Auth(token)` - set up token for the client.  
-* `Connect(resume, intents)` - connect the client to the gateway and start to receive intents.  
+* `Connect(resume, intents)` - connect the client to the gateway and start to receive intents. Args is optional.  
 * `Disconnect()` - disconnect the client.  
 * `Request(method, route, data)` - send a request to Discord API.  
 * `WsSend(data)` - send data to the gateway directly.  
